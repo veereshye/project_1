@@ -1,3 +1,4 @@
 print("SQL")
-print("JAVA")
-print("linux")
+x=10
+y=20
+print(x+y)
